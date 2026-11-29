@@ -29673,7 +29673,7 @@
     "amountOrCost": "Funded ($549,928)",
     "description": "NSF-funded high school/youth program hosted by Indiana University (BLOOMINGTON, IN).",
     "link": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2641636",
-    "id": 2465
+    "id": 1989
   },
   {
     "title": "Collaborative Research: Frameworks: ML4GW, a machine learning ecosystem for gravitational wave data analysis",
@@ -29688,7 +29688,7 @@
     "amountOrCost": "Funded ($880,650)",
     "description": "NSF-funded high school/youth program hosted by University of Minnesota-Twin Cities (MINNEAPOLIS, MN).",
     "link": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2609004",
-    "id": 2471
+    "id": 1990
   },
   {
     "title": "Advancing Methods for Analyzing Mathematical Proof Language",
@@ -29703,7 +29703,7 @@
     "amountOrCost": "Funded ($291,134)",
     "description": "NSF-funded high school/youth program hosted by Texas State University - San Marcos (SAN MARCOS, TX).",
     "link": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2600424",
-    "id": 2668
+    "id": 1991
   },
   {
     "title": "Collaborative Research: Multiscale modeling of viral infections: Dynamics and applications",
@@ -29718,7 +29718,7 @@
     "amountOrCost": "Funded ($173,777)",
     "description": "NSF-funded high school/youth program hosted by University of Tennessee Chattanooga (CHATTANOOGA, TN).",
     "link": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2602110",
-    "id": 2854
+    "id": 1992
   },
   {
     "title": "REU SITE: Research in Consumer Networking Technologies",
@@ -29733,7 +29733,7 @@
     "amountOrCost": "Funded ($456,210)",
     "description": "NSF-funded high school/youth program hosted by University of Missouri-Columbia (COLUMBIA, MO).",
     "link": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2548100",
-    "id": 2964
+    "id": 1993
   },
   {
     "title": "EPSCoR Research Fellows: NSF: Integrating GeoAI and Spatiotemporal Analytics to Model Demand, Supply, and Predictive Trends in the Engineering Workforce",
@@ -29748,7 +29748,7 @@
     "amountOrCost": "Funded ($236,514)",
     "description": "NSF-funded high school/youth program hosted by University of Arkansas (FAYETTEVILLE, AR).",
     "link": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2624574",
-    "id": 3041
+    "id": 1994
   },
   {
     "title": "EAGER: Characterizing Design Knowledge Generation During Prototype Testing for Advanced Manufacturing and AI/ML-Enabled Product Innovation",
@@ -29763,7 +29763,7 @@
     "amountOrCost": "Funded ($199,601)",
     "description": "NSF-funded high school/youth program hosted by University of Minnesota-Twin Cities (MINNEAPOLIS, MN).",
     "link": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2630527",
-    "id": 3051
+    "id": 1995
   },
   {
     "title": "Conference: Advancing Community Collaborations in Open Research and Data Systems (ACCORDS)",
@@ -29778,7 +29778,7 @@
     "amountOrCost": "Funded ($49,994)",
     "description": "NSF-funded high school/youth program hosted by Howard University (WASHINGTON, DC).",
     "link": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2624046",
-    "id": 3059
+    "id": 1996
   },
   {
     "title": "Next Generation Satellite Lidar Sensing, Neural Compression, and Accelerated Neural Inference",
@@ -29793,7 +29793,7 @@
     "amountOrCost": "Funded ($536,330)",
     "description": "NSF-funded high school/youth program hosted by University of Delaware (NEWARK, DE).",
     "link": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2622711",
-    "id": 3456
+    "id": 1997
   },
   {
     "title": "Semiconductor-Gain-Integrated Nonlinear Nanophotonic Circuits in Lithium Niobate",
@@ -29808,6 +29808,291 @@
     "amountOrCost": "Funded ($437,500)",
     "description": "NSF-funded high school/youth program hosted by California Institute of Technology (PASADENA, CA).",
     "link": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2625394",
-    "id": 3457
+    "id": 1998
+  },
+  {
+    "title": "Collaborative Research: NeTS: ROSE-QNet: Resource Optimization for Scalable and Efficient Hybrid Quantum Networks",
+    "category": "Research",
+    "grades": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "deadline": "12/31/2029",
+    "amountOrCost": "Funded ($197,450)",
+    "description": "NSF-funded high school/youth program hosted by University of Texas at San Antonio (SAN ANTONIO, TX).",
+    "link": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2615824",
+    "id": 2059
+  },
+  {
+    "title": "SCH: Cortical folding in digital brain twins for traumatic brain injury",
+    "category": "Research",
+    "grades": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "deadline": "12/31/2030",
+    "amountOrCost": "Funded ($1,125,000)",
+    "description": "NSF-funded high school/youth program hosted by University of Georgia Research Foundation Inc (ATHENS, GA).",
+    "link": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2556089",
+    "id": 2060
+  },
+  {
+    "title": "FET: Molecular Super Intelligence through Programmable Vesicle Fusion",
+    "category": "Research",
+    "grades": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "deadline": "12/31/2030",
+    "amountOrCost": "Funded ($497,733)",
+    "description": "NSF-funded high school/youth program hosted by University of Washington (SEATTLE, WA).",
+    "link": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2550992",
+    "id": 2061
+  },
+  {
+    "title": "Conference: Forging Pathways in Preservice Teacher Education for the Future of Data and Computing",
+    "category": "Scholarship",
+    "grades": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "deadline": "10/31/2027",
+    "amountOrCost": "Funded ($199,666)",
+    "description": "NSF-funded high school/youth program hosted by Arizona State University (SCOTTSDALE, AZ).",
+    "link": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2627960",
+    "id": 2448
+  },
+  {
+    "title": "Building Teacher Capacity for Teaching Across Science Disciplines Using \"Smart\" Greenhouses",
+    "category": "Scholarship",
+    "grades": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "deadline": "03/31/2028",
+    "amountOrCost": "Funded ($447,697)",
+    "description": "NSF-funded high school/youth program hosted by Texas A&M University (COLLEGE STATION, TX).",
+    "link": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2702395",
+    "id": 2465
+  },
+  {
+    "title": "Collaborative Research: Shifting Drought Patterns in West Africa: Constraining Model Simulations with Paleo Reconstructions",
+    "category": "Scholarship",
+    "grades": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "deadline": "08/31/2027",
+    "amountOrCost": "Funded ($224,594)",
+    "description": "NSF-funded high school/youth program hosted by University of Massachusetts Boston (DORCHESTER, MA).",
+    "link": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2700124",
+    "id": 2476
+  },
+  {
+    "title": "VINES: Track 1: Intelligent Resilient Overlays for NextG Networks (IRONN)",
+    "category": "Scholarship",
+    "grades": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "deadline": "09/30/2029",
+    "amountOrCost": "Funded ($669,000)",
+    "description": "NSF-funded high school/youth program hosted by University of Pittsburgh (PITTSBURGH, PA).",
+    "link": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2548922",
+    "id": 2477
+  },
+  {
+    "title": "CISE AF: The complexity of matrix multiplication",
+    "category": "Summer Program",
+    "grades": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "deadline": "11/30/2029",
+    "amountOrCost": "Funded ($525,284)",
+    "description": "NSF-funded high school/youth program hosted by Texas A&M University (COLLEGE STATION, TX).",
+    "link": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2551366",
+    "id": 2530
+  },
+  {
+    "title": "Degenerations of Kahler manifolds and special non-compact Kahler metrics",
+    "category": "Summer Program",
+    "grades": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "deadline": "05/31/2028",
+    "amountOrCost": "Funded ($81,521)",
+    "description": "NSF-funded high school/youth program hosted by Tufts University (MEDFORD, MA).",
+    "link": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2700517",
+    "id": 2531
+  },
+  {
+    "title": "III: Enhancing Robustness of Vision Foundation Models against Spurious Reasoning",
+    "category": "Summer Program",
+    "grades": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "deadline": "11/30/2029",
+    "amountOrCost": "Funded ($706,245)",
+    "description": "NSF-funded high school/youth program hosted by University of Virginia Main Campus (CHARLOTTESVILLE, VA).",
+    "link": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2616763",
+    "id": 2533
+  },
+  {
+    "title": "Artificial Intelligence-Assisted Socially Interactive Agents to Transform Undergraduate STEM Advising",
+    "category": "Summer Program",
+    "grades": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "deadline": "09/30/2029",
+    "amountOrCost": "Funded ($399,983)",
+    "description": "NSF-funded high school/youth program hosted by Florida International University (MIAMI, FL).",
+    "link": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613794",
+    "id": 2586
+  },
+  {
+    "title": "SCH: NSF-BSF: Anatomically-Aware Foundation Models and Generative Image Synthesis for Change Detection in Medical Images",
+    "category": "Summer Program",
+    "grades": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "deadline": "12/31/2030",
+    "amountOrCost": "Funded ($1,124,992)",
+    "description": "NSF-funded high school/youth program hosted by Massachusetts Institute of Technology (CAMBRIDGE, MA).",
+    "link": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2600730",
+    "id": 2896
+  },
+  {
+    "title": "SCH: Transforming Indoor Physical Surfaces into Pervasive Health Sensors Through Structural Vibration Foundation Models",
+    "category": "Summer Program",
+    "grades": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "deadline": "10/31/2030",
+    "amountOrCost": "Funded ($1,125,000)",
+    "description": "NSF-funded high school/youth program hosted by University of Illinois at Urbana-Champaign (URBANA, IL).",
+    "link": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2601154",
+    "id": 2909
+  },
+  {
+    "title": "SBIR Phase II: AI-Enabled Acoustic Signal Interpretation for Automated, Standardized Quality Control Testing",
+    "category": "Summer Program",
+    "grades": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "deadline": "08/31/2028",
+    "amountOrCost": "Funded ($1,165,919)",
+    "description": "NSF-funded high school/youth program hosted by SIGNAL-WISE LLC (TROY, MI).",
+    "link": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537270",
+    "id": 3267
+  },
+  {
+    "title": "CISE AF: Strategic Visioning for an EPSCoR Center on Algorithms for Future of Intelligence, Cybersecurity, and Quantum Computing: Planning and SEED Research Advancement",
+    "category": "Summer Program",
+    "grades": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "deadline": "11/30/2028",
+    "amountOrCost": "Funded ($500,000)",
+    "description": "NSF-funded high school/youth program hosted by Brown University (PROVIDENCE, RI).",
+    "link": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2629360",
+    "id": 3273
+  },
+  {
+    "title": "CAREER: Towards Automated and Reliable Time-Series Anomaly Detection",
+    "category": "Summer Program",
+    "grades": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "deadline": "08/31/2031",
+    "amountOrCost": "Funded ($634,070)",
+    "description": "NSF-funded high school/youth program hosted by OHIO STATE UNIVERSITY, THE (COLUMBUS, OH).",
+    "link": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2543459",
+    "id": 3365
+  },
+  {
+    "title": "CNS Core: Small: Low-Power Wide-Area Networks for Industrial Automation",
+    "category": "Scholarship",
+    "grades": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "deadline": "09/30/2026",
+    "amountOrCost": "Funded ($3,673)",
+    "description": "NSF-funded high school/youth program hosted by University of Texas at Dallas (RICHARDSON, TX).",
+    "link": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2601685",
+    "id": 3562
+  },
+  {
+    "title": "CAREER: Birational Geometry and K-stability of Algebraic Varieties",
+    "category": "Scholarship",
+    "grades": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "deadline": "06/30/2029",
+    "amountOrCost": "Funded ($162,009)",
+    "description": "NSF-funded high school/youth program hosted by Stanford University (STANFORD, CA).",
+    "link": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2707109",
+    "id": 3599
+  },
+  {
+    "title": "CSR: NeTS: Small: System Challenges of Data-Augmented Large-Language Model Serving",
+    "category": "Scholarship",
+    "grades": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "deadline": "11/30/2029",
+    "amountOrCost": "Funded ($600,000)",
+    "description": "NSF-funded high school/youth program hosted by University of Chicago (CHICAGO, IL).",
+    "link": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2454069",
+    "id": 3601
   }
 ]
